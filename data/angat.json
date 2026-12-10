@@ -1,15 +1,15 @@
 {
   "source": "PAGASA Dam Water Level Update (https://pagasa.dost.gov.ph/flood)",
-  "lastUpdated": "2026-12-10T06:57:16+08:00",
+  "lastUpdated": "2026-12-10T19:01:30+08:00",
   "current": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "observationTime": "08:00 AM",
-    "rwl": 213.01,
-    "deviation24hr": 0.0,
+    "rwl": 213.0,
+    "deviation24hr": -0.01,
     "nhwl": 212.0,
-    "deviationFromNhwl": 1.01,
-    "ruleCurve": 206.16,
-    "deviationFromRuleCurve": 6.85
+    "deviationFromNhwl": 1.0,
+    "ruleCurve": 206.22,
+    "deviationFromRuleCurve": 6.78
   },
   "history": [
     {
@@ -749,6 +749,12 @@
       "time": "08:00 AM",
       "rwl": 213.01,
       "ruleCurve": 206.16
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00 AM",
+      "rwl": 213.0,
+      "ruleCurve": 206.22
     }
   ]
 }
